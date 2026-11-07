@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "NetPulse",
+    "slug": "netpulse",
+    "scheme": "netpulse",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.netpulse.mobile"
+    },
+    "android": {
+      "package": "com.netpulse.mobile",
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [],
+    "extra": {
+      "appStage": "development",
+      "paymentMode": "disabled"
+    }
+  }
+}
