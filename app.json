@@ -19,6 +19,14 @@
     "extra": {
       "appStage": "development",
       "paymentMode": "disabled"
+    },
+    "web": {
+      "name": "NetPulse",
+      "shortName": "NetPulse",
+      "bundler": "metro",
+      "output": "single",
+      "themeColor": "#080F25",
+      "backgroundColor": "#080F25"
     }
   }
 }
