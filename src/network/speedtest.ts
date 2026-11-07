@@ -1,3 +1,4 @@
+declare const process: { env: Record<string, string | undefined> };
 /**
  * Optional real speed test. Requires a dedicated, CORS-enabled HTTPS throughput server.
  * No measurement is fabricated or substituted from a single HTTP ping.
