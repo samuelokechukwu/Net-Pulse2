@@ -32,6 +32,15 @@ Use Expo CLI to launch an Android device, an iOS simulator on macOS, or scan wit
 - `docs/INTEGRATIONS.md` — payment and fulfillment controls
 - `docs/RELEASE_PLAN.md` — incremental release plan
 
+## Expanded Figma-informed screens
+The code includes the previously identified Figma concepts: splash branding/header, onboarding, sign-in shell, internet plan setup, dashboard, real Speed Test (requires external HTTPS test server), Diagnosis, guided Optimize Connection, traffic-performance modes (Gaming, Streaming, Video Call, Download, Work), Low Data Mode, History, Coverage Map placeholder, Premium, settings, notifications, support, and marketplace. Select screens are accessible from Home, Optimize or Profile.
+
+**Design access limitation:** the Figma account is over its MCP tool-call quota, so this implementation is based on the confirmed Figma frame names already retrieved, not pixel-perfect access to every frame. A full visual/design audit is still necessary once the quota resets or an export is provided.
+
+**Real vs planned:** Speed Test runs real HTTP download/upload measurements once `EXPO_PUBLIC_SPEEDTEST_BASE_URL` is configured; no speed-test server is provisioned by default. History persists only during the current app session. Performance profiles and Low Data Mode are advisory/preferences; they do not currently change Android/iOS network routing or block background data. Account sign-in, coverage map data, subscriptions, and purchases have explicit disabled/unconnected states.
+
+**Start a speed test server:** Follow [server/README.md](server/README.md), provision HTTPS and a bandwidth budget, then set the Expo public environment variable and rebuild the app.
+
 ## Status and next milestones
 1. Install/typecheck, device smoke tests, accessibility review and refine visual parity with Figma.
 2. Select an authorized Nigerian VTU/bill aggregator and regulated PSP; build a secure backend with sandbox catalog and order fulfillment.
